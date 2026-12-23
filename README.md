@@ -7,6 +7,10 @@
 ## Why Use DEXX?
 
 Standard Windows tools can feel slow, cluttered, or limited when you need to find files quickly or completely remove a stubborn program. DEXX brings a cleaner desktop experience, smarter file organization, and deeper cleanup tools together in one simple interface.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d358b86a-a5be-4e42-8159-df97105f996c" /> <img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/925333e2-6cb9-4d48-b839-c8f217a0c0e0" /> <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/23af11f7-0458-44ec-ad61-84a68cbc19af" />
+
+
+
 
 ---
 
